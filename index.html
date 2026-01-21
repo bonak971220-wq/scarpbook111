@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>SCRAPBOOK 1998 WORLD</title>
+    <style>
+        body {
+            background-color: #f0f0f0;
+            background-image: url('paper_texture.jpg'); /* 종이 질감 배경 */
+            margin: 0;
+            padding: 0;
+            font-family: 'Courier New', Courier, monospace;
+            overflow-x: hidden;
+        }
+
+        /* 좌측 90년대 스타일 사이드바 */
+        #side-nav {
+            position: fixed;
+            left: 0;
+            top: 0;
+            width: 150px;
+            height: 100vh;
+            background: #ff007f; /* 쇼킹 핑크 */
+            color: white;
+            padding: 20px;
+            border-right: 5px double #00ffff;
+            z-index: 100;
+        }
+
+        .nav-item {
+            margin-bottom: 20px;
+            cursor: pointer;
+            font-weight: bold;
+            text-transform: uppercase;
+            border: 2px outset #ffb6c1;
+            padding: 5px;
+            text-align: center;
+        }
+
+        /* 메인 스크랩북 영역 */
+        #main-content {
+            margin-left: 180px;
+            padding: 40px;
+            position: relative;
+        }
+
+        /* 스크랩 요소 스타일 (겹치기 효과) */
+        .scrap-item {
+            position: absolute;
+            background: white;
+            padding: 10px;
+            box-shadow: 5px 5px 0px rgba(0,0,0,0.2);
+            border: 1px solid #ddd;
+        }
+
+        .photo-1 { top: 50px; left: 50px; transform: rotate(-5deg); width: 250px; }
+        .photo-2 { top: 120px; left: 350px; transform: rotate(3deg); width: 300px; z-index: 2; }
+        .note-1 { top: 400px; left: 80px; background: #ffffa5; width: 200px; transform: rotate(2deg); padding: 20px; font-family: 'Comic Sans MS', cursive; }
+
+        /* 뉴스/플레이리스트 섹션 */
+        .playlist-box {
+            position: absolute;
+            top: 50px;
+            right: 50px;
+            width: 250px;
+            background: #0000ff;
+            color: white;
+            padding: 15px;
+            border-radius: 15px;
+        }
+
+        h1 { font-size: 3em; color: #ff007f; text-shadow: 2px 2px #00ffff; }
+        
+        .marquee-zone {
+            background: #000;
+            color: #0f0;
+            padding: 5px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="side-nav">
+        <div style="font-size: 12px; margin-bottom: 30px;">THE STATION</div>
+        <div class="nav-item">HOME</div>
+        <div class="nav-item">PHOTO</div>
+        <div class="nav-item">MUSIC</div>
+        <div class="nav-item">GUESTBOOK</div>
+    </div>
+
+    <div id="main-content">
+        <h1>Welcome to My Scrapbook!</h1>
+        
+        <div class="scrap-item photo-1">
+            <img src="your-image-1.jpg" style="width:100%">
+            <p>October 2025 Memes</p>
+        </div>
+
+        <div class="scrap-item photo-2">
+            <h2 style="color: blue;">NEWS</h2>
+            <p>새로운 소식이 여기에 표시됩니다. 90년대 잡지처럼 텍스트를 배치해 보세요.</p>
+            <img src="your-image-2.jpg" style="width:100%">
+        </div>
+
+        <div class="scrap-item note-1">
+            <b>Don't Forget!</b><br>
+            이 웹사이트는 가로로 스크롤됩니다. 끝까지 확인해보세요!
+        </div>
+
+        <div class="playlist-box">
+            <h3>OCTOBER PLAYLIST</h3>
+            <ul>
+                <li>Song A - Artist</li>
+                <li>Song B - Artist</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="marquee-zone">
+        <marquee>WELCOME TO THE DIGITAL SCRAPBOOK WORLD... UPDATE: 2026-01-21... KEEP ON SPICING!</marquee>
+    </div>
+
+</body>
+</html>
